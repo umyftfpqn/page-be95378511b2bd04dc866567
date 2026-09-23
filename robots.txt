@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--cokeplus-le7n539j.com/sitemap.xml

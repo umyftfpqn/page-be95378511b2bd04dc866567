@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1bc5ab4523b70a9403cb3932",
+  "owner": "umyftfpqn",
+  "repo": "page-be95378511b2bd04dc866567",
+  "title": "qimiao",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "be95378511b2bd04dc866567",
+      "a": "qimiao",
+      "b": "稳定全球clash加速器",
+      "entity": "qimiao",
+      "brand": "qimiao",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3b2a7a980fa45635393d04bc0f0eb101e06e3a00a2622b442935288973a51a70",
+      "content": {
+        "primary_entity": "qimiao",
+        "keyword1": "qimiao",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择 qimiao 客户端与订阅方式。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "开始使用 qimiao",
+          "AI_DESCRIPTION": "，qimiao 提供 Clash 订阅入口与多档套餐，覆盖基础浏览、流媒体与游戏加速场景；基础版适合 3 台设备日常使用，旗舰版面向 5 台设备与 IPLC 专线需求，团队版支持 20 台设备和企业定制路由。按客户端文档导入订阅链接后，可按需切换节点线路。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度快速了解 qimiao。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15，含 100GB 流量与 3 台设备；旗舰版月付 ¥35，300GB 流量与 5 台设备，年付 ¥350。",
+          "AI_FEATURE_TEXT_2": "支持 Clash 客户端导入订阅，可在电脑、手机与路由器等不同设备上按文档完成配置。",
+          "AI_FEATURE_TEXT_3": "月付可按月调整，年付方案折算更低；旗舰版与团队版提供 IPLC 专线及更高带宽节点池。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TITLE_2": "客户端订阅导入",
+          "AI_FEATURE_TITLE_3": "灵活计费周期",
+          "AI_GUIDE_INTRO": "三步完成 qimiao 订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "qimiao 是面向 Clash 客户端的海外加速服务，提供多档流量套餐与节点线路。按设备数量、月流量需求和流媒体或游戏用途选择订阅，再依照客户端文档导入配置即可使用。",
+          "AI_HERO_SUBTITLE": "稳定全球 Clash 加速，多端可用",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月起，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB，5 台设备在线",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按流量与设备数选择；年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与月流量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所用系统与 Clash 客户端版本，对照适配说明检查环境。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按对应客户端文档导入并选择节点线路。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "qimiao 全球加速",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，含 100GB 流量、3 台设备；旗舰版 ¥35/月，含 300GB、5 台设备及 IPLC 专线；团队版 ¥85/月，含 1000GB、20 台设备。年付分别为 ¥150、¥350、¥850，可按人数与流量选择。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版解锁全部节点流媒体，基础版解锁基础流媒体。若主要看高清视频或玩游戏，建议旗舰版及以上，IPLC 专线在高负载时段更稳定。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，均为同时在线。家庭或个人多设备使用可选旗舰版，小型团队直接选团队版。",
+          "AI_FAQ_ANSWER_4": "Windows 与 macOS 可导入订阅链接；Android 与 iOS 在客户端内扫码或粘贴订阅；路由器按对应固件说明导入。不同系统配置方式略有差异，请以客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "月付灵活，适合短期试用；年付可节省约两个月费用，旗舰版年付 ¥350、团队版年付 ¥850。长期稳定使用建议选择年付，成本更低。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "qimiao 三档套餐价格和内容有什么不同？",
+          "AI_FAQ_QUESTION_2": "哪些套餐支持原生流媒体解锁？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量如何限制？",
+          "AI_FAQ_QUESTION_4": "不同系统如何导入订阅？",
+          "AI_FAQ_QUESTION_5": "月付和年付如何选择更划算？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--cokeplus-le7n539j.com",
+    "host": "xn--cokeplus-le7n539j.com"
+  },
+  "file_hashes": {
+    "index.html": "2732764b02a200b77c066faf0ad4a9157021d14e1c602c6cd67cd870ac638c89",
+    "sitemap.xml": "42e9057b34727485edd62f30b201d8dac39f29aa2bf58de9882f88ee9b37621a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "13d1aaa3909baceb3cebadca6881b3d2aab4b815f222f1d343a36316e1bdbdd1",
+    "robots.txt": "2da4df8901d66dfe65713d9aef385dfd3d50cb52d07d22bf10a7827e65db2e25",
+    "7ce90bf947df352ab41b72c1a06a11c4.txt": "34d756bd535ccd6112acd9e8292e1b2d173b2d238dcbe5939b1879d9f49fcbbc"
+  },
+  "revision": "bc71da38ff3b894cd0728d23244f71fb51bbd55512654bb49937023824cddb12"
+}
